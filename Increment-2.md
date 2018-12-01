@@ -33,8 +33,3 @@ Then the details are stored in Firebase.
 
 After Logging in the user is directed to home page where we provide text box to enter input and a search button.
 We also have another page for camera integration where the user can take a picture and upload it and search according to that.
-
-Github link:
-
-
-Project Managment:
